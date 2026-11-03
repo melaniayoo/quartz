@@ -12,7 +12,7 @@
     <lastmod>2026-09-11T16:34:40.000Z</lastmod>
   </url><url>
     <loc>https://melaniayoo.github.io/quartz/computer/clock-rate</loc>
-    <lastmod>2026-09-21T02:44:41.695Z</lastmod>
+    <lastmod>2026-10-17T20:05:02.000Z</lastmod>
   </url><url>
     <loc>https://melaniayoo.github.io/quartz/computer/control-unit</loc>
     <lastmod>2026-09-11T16:34:40.000Z</lastmod>
@@ -21,7 +21,7 @@
     <lastmod>2026-09-11T16:34:40.000Z</lastmod>
   </url><url>
     <loc>https://melaniayoo.github.io/quartz/computer/dram</loc>
-    <lastmod>2026-09-11T16:34:40.000Z</lastmod>
+    <lastmod>2026-10-17T20:05:02.000Z</lastmod>
   </url><url>
     <loc>https://melaniayoo.github.io/quartz/computer/dsp</loc>
     <lastmod>2026-09-11T16:34:40.000Z</lastmod>
@@ -39,13 +39,13 @@
     <lastmod>2026-09-11T16:34:40.000Z</lastmod>
   </url><url>
     <loc>https://melaniayoo.github.io/quartz/computer/nand-flash</loc>
-    <lastmod>2026-09-11T16:34:40.000Z</lastmod>
+    <lastmod>2026-10-17T20:05:02.000Z</lastmod>
   </url><url>
     <loc>https://melaniayoo.github.io/quartz/computer/nor-flash</loc>
     <lastmod>2026-09-11T16:34:40.000Z</lastmod>
   </url><url>
     <loc>https://melaniayoo.github.io/quartz/computer/npu</loc>
-    <lastmod>2026-09-21T02:19:34.921Z</lastmod>
+    <lastmod>2026-10-17T20:05:02.000Z</lastmod>
   </url><url>
     <loc>https://melaniayoo.github.io/quartz/computer/register</loc>
     <lastmod>2026-09-11T16:34:40.000Z</lastmod>
@@ -57,13 +57,85 @@
     <lastmod>2026-09-11T16:34:40.000Z</lastmod>
   </url><url>
     <loc>https://melaniayoo.github.io/quartz/computer/ssd</loc>
-    <lastmod>2026-09-11T16:34:40.000Z</lastmod>
+    <lastmod>2026-10-17T20:05:02.000Z</lastmod>
   </url><url>
     <loc>https://melaniayoo.github.io/quartz/computer/thread-scheduling</loc>
     <lastmod>2026-09-11T16:34:40.000Z</lastmod>
   </url><url>
     <loc>https://melaniayoo.github.io/quartz/computer/thread</loc>
     <lastmod>2026-09-11T16:34:40.000Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/ece231/carrier-concentrations-and-fermi-level-in-doped-semiconductors</loc>
+    <lastmod>2026-10-26T18:30:12.155Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/ece231/atomic-bonding-and-energy-level-splitting</loc>
+    <lastmod>2026-10-26T17:32:16.296Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/ece231/carrier-drift</loc>
+    <lastmod>2026-10-26T18:49:02.084Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/ece231/carrier-transport</loc>
+    <lastmod>2026-10-26T18:08:09.397Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/ece231/characteristics-of-majority-and-minority-carriers-in-semiconductors</loc>
+    <lastmod>2026-10-19T00:18:56.944Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/ece231/compensated-semiconductors</loc>
+    <lastmod>2026-10-26T18:54:19.096Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/ece231/continuity-equation</loc>
+    <lastmod>2026-10-26T19:48:47.621Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/ece231/density-of-states-and-fermi-function</loc>
+    <lastmod>2026-10-26T18:02:59.969Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/ece231/diffusion-and-the-einstein-relationship</loc>
+    <lastmod>2026-10-26T19:05:14.166Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/ece231/</loc>
+    <lastmod>2026-10-17T20:05:02.000Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/ece231/effective-mass-and-e-k-diagrams</loc>
+    <lastmod>2026-10-26T18:42:49.799Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/ece231/electric-field-in-pn-junction</loc>
+    <lastmod>2026-10-26T20:04:25.070Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/ece231/electrostatic-potential</loc>
+    <lastmod>2026-10-26T20:10:08.686Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/ece231/energy-bands-and-crystal-structures</loc>
+    <lastmod>2026-10-26T17:40:41.863Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/ece231/equilibrium-carrier-concentrations</loc>
+    <lastmod>2026-10-26T18:12:27.005Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/ece231/excess-carrier-recombination</loc>
+    <lastmod>2026-10-26T19:27:14.642Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/ece231/extrinsic-semiconductors-and-doping</loc>
+    <lastmod>2026-10-26T18:25:18.136Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/ece231/fermi-level-and-degeneracy</loc>
+    <lastmod>2026-10-26T18:43:23.632Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/ece231/hole-probability-and-carrier-energy-distributions</loc>
+    <lastmod>2026-10-26T18:07:29.383Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/ece231/intrinsic-semiconductors-and-carrier-generation</loc>
+    <lastmod>2026-10-26T18:17:10.026Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/ece231/laboratory-instruments</loc>
+    <lastmod>2026-10-17T20:05:02.000Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/ece231/materials-and-crystal-structure</loc>
+    <lastmod>2026-10-17T20:05:02.000Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/ece231/nonequilibrium-semiconductors</loc>
+    <lastmod>2026-10-26T19:20:23.777Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/ece231/quasi-fermi-levels</loc>
+    <lastmod>2026-10-26T19:55:59.867Z</lastmod>
   </url><url>
     <loc>https://melaniayoo.github.io/quartz/cybersecurity/cia-triad</loc>
     <lastmod>2026-09-11T16:34:40.000Z</lastmod>
@@ -98,8 +170,32 @@
     <loc>https://melaniayoo.github.io/quartz/cybersecurity/zero-trust</loc>
     <lastmod>2026-09-11T16:34:40.000Z</lastmod>
   </url><url>
+    <loc>https://melaniayoo.github.io/quartz/web/was</loc>
+    <lastmod>2026-09-11T16:34:40.000Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/web/jwt</loc>
+    <lastmod>2026-07-08T04:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/web/load-balancing</loc>
+    <lastmod>2026-09-11T16:34:40.000Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/web/redis</loc>
+    <lastmod>2026-09-11T16:34:40.000Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/web/svn</loc>
+    <lastmod>2026-09-11T16:34:40.000Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/web/websocket</loc>
+    <lastmod>2026-09-11T16:34:40.000Z</lastmod>
+  </url><url>
     <loc>https://melaniayoo.github.io/quartz/university/1-ph-circuits</loc>
-    <lastmod>2026-09-27T23:06:09.045Z</lastmod>
+    <lastmod>2026-10-17T20:05:02.000Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/university/3-ph-circuits-and-pf-improvement</loc>
+    <lastmod>2026-10-19T00:39:36.562Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/university/conditional-probabilities</loc>
+    <lastmod>2026-10-27T02:17:39.760Z</lastmod>
   </url><url>
     <loc>https://melaniayoo.github.io/quartz/university/axioms-of-probability</loc>
     <lastmod>2026-09-11T16:34:40.000Z</lastmod>
@@ -107,8 +203,20 @@
     <loc>https://melaniayoo.github.io/quartz/university/basic-principle-of-counting</loc>
     <lastmod>2026-09-11T16:34:40.000Z</lastmod>
   </url><url>
+    <loc>https://melaniayoo.github.io/quartz/university/bayes-theorem</loc>
+    <lastmod>2026-10-27T02:29:09.340Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/university/bernoulli-and-binomial-random-variable</loc>
+    <lastmod>2026-10-27T04:42:31.405Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/university/continuous-random-variables</loc>
+    <lastmod>2026-10-27T05:05:55.893Z</lastmod>
+  </url><url>
     <loc>https://melaniayoo.github.io/quartz/university/digital-timer-pcb</loc>
-    <lastmod>2026-09-29T21:30:49.041Z</lastmod>
+    <lastmod>2026-10-17T20:05:02.000Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/university/discrete-random-variables</loc>
+    <lastmod>2026-10-27T02:58:41.592Z</lastmod>
   </url><url>
     <loc>https://melaniayoo.github.io/quartz/university/ece106</loc>
     <lastmod>2026-09-11T16:34:40.000Z</lastmod>
@@ -135,7 +243,7 @@
     <lastmod>2026-09-11T16:34:40.000Z</lastmod>
   </url><url>
     <loc>https://melaniayoo.github.io/quartz/university/ece207</loc>
-    <lastmod>2026-09-11T16:34:40.000Z</lastmod>
+    <lastmod>2026-10-17T20:05:02.000Z</lastmod>
   </url><url>
     <loc>https://melaniayoo.github.io/quartz/university/ece222</loc>
     <lastmod>2026-09-11T16:34:40.000Z</lastmod>
@@ -147,19 +255,40 @@
     <lastmod>2026-09-11T16:34:40.000Z</lastmod>
   </url><url>
     <loc>https://melaniayoo.github.io/quartz/university/ece260</loc>
-    <lastmod>2026-09-11T16:34:40.000Z</lastmod>
+    <lastmod>2026-10-17T20:05:02.000Z</lastmod>
   </url><url>
     <loc>https://melaniayoo.github.io/quartz/university/ece298</loc>
-    <lastmod>2026-09-11T16:34:40.000Z</lastmod>
+    <lastmod>2026-10-17T20:05:02.000Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/university/expectation-of-sums</loc>
+    <lastmod>2026-10-27T05:07:52.900Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/university/expectation</loc>
+    <lastmod>2026-10-27T05:16:41.480Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/university/functions-of-a-random-variable</loc>
+    <lastmod>2026-10-27T03:08:22.416Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/university/independent-events</loc>
+    <lastmod>2026-10-27T02:39:20.597Z</lastmod>
   </url><url>
     <loc>https://melaniayoo.github.io/quartz/university/magnetic-circuits</loc>
-    <lastmod>2026-10-07T19:45:09.215Z</lastmod>
+    <lastmod>2026-10-17T20:05:02.000Z</lastmod>
   </url><url>
     <loc>https://melaniayoo.github.io/quartz/university/overview-of-power-systems</loc>
-    <lastmod>2026-09-26T04:15:09.827Z</lastmod>
+    <lastmod>2026-10-17T20:05:02.000Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/university/poisson-and-geometric-random-variables</loc>
+    <lastmod>2026-10-27T04:50:56.911Z</lastmod>
   </url><url>
     <loc>https://melaniayoo.github.io/quartz/university/power-factor-correction</loc>
-    <lastmod>2026-09-26T06:44:48.765Z</lastmod>
+    <lastmod>2026-10-17T20:05:02.000Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/university/random-variables-variance-and-examples</loc>
+    <lastmod>2026-10-27T03:23:19.989Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/university/random-variables</loc>
+    <lastmod>2026-10-27T02:52:44.615Z</lastmod>
   </url><url>
     <loc>https://melaniayoo.github.io/quartz/university/sample-space-and-events</loc>
     <lastmod>2026-09-11T16:34:40.000Z</lastmod>
@@ -167,61 +296,25 @@
     <loc>https://melaniayoo.github.io/quartz/university/sample-spaces-having-equally-likely-outcomes</loc>
     <lastmod>2026-09-11T16:34:40.000Z</lastmod>
   </url><url>
+    <loc>https://melaniayoo.github.io/quartz/university/signals</loc>
+    <lastmod>2026-10-28T09:38:34.701Z</lastmod>
+  </url><url>
     <loc>https://melaniayoo.github.io/quartz/university/single-phase-systems</loc>
-    <lastmod>2026-09-26T05:39:08.682Z</lastmod>
+    <lastmod>2026-10-17T20:05:02.000Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/university/standard-normal-distribution</loc>
+    <lastmod>2026-10-27T05:33:13.710Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/university/stm32-microcontroller-fundamentals</loc>
+    <lastmod>2026-10-18T23:50:39.962Z</lastmod>
   </url><url>
     <loc>https://melaniayoo.github.io/quartz/university/three-phase-systems</loc>
-    <lastmod>2026-09-30T17:08:39.125Z</lastmod>
+    <lastmod>2026-10-17T20:05:02.000Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/university/uniform-and-normal-random-variables</loc>
+    <lastmod>2026-10-27T05:25:07.129Z</lastmod>
   </url><url>
     <loc>https://melaniayoo.github.io/quartz/university/university-of-waterloo</loc>
-    <lastmod>2026-09-11T16:34:40.000Z</lastmod>
-  </url><url>
-    <loc>https://melaniayoo.github.io/quartz/ece231/</loc>
-    <lastmod>2026-09-11T16:34:40.000Z</lastmod>
-  </url><url>
-    <loc>https://melaniayoo.github.io/quartz/ece231/laboratory-instruments</loc>
-    <lastmod>2026-09-23T15:17:46.755Z</lastmod>
-  </url><url>
-    <loc>https://melaniayoo.github.io/quartz/ece231/materials-and-crystal-structure</loc>
-    <lastmod>2026-10-07T22:45:53.390Z</lastmod>
-  </url><url>
-    <loc>https://melaniayoo.github.io/quartz/web/was</loc>
-    <lastmod>2026-09-11T16:34:40.000Z</lastmod>
-  </url><url>
-    <loc>https://melaniayoo.github.io/quartz/web/jwt</loc>
-    <lastmod>2026-07-08T04:00:00.000Z</lastmod>
-  </url><url>
-    <loc>https://melaniayoo.github.io/quartz/web/load-balancing</loc>
-    <lastmod>2026-09-11T16:34:40.000Z</lastmod>
-  </url><url>
-    <loc>https://melaniayoo.github.io/quartz/web/redis</loc>
-    <lastmod>2026-09-11T16:34:40.000Z</lastmod>
-  </url><url>
-    <loc>https://melaniayoo.github.io/quartz/web/svn</loc>
-    <lastmod>2026-09-11T16:34:40.000Z</lastmod>
-  </url><url>
-    <loc>https://melaniayoo.github.io/quartz/web/websocket</loc>
-    <lastmod>2026-09-11T16:34:40.000Z</lastmod>
-  </url><url>
-    <loc>https://melaniayoo.github.io/quartz/electrical-engineering/electronic-devices/capacitor</loc>
-    <lastmod>2026-09-11T16:34:40.000Z</lastmod>
-  </url><url>
-    <loc>https://melaniayoo.github.io/quartz/electrical-engineering/electronic-devices/diode</loc>
-    <lastmod>2026-09-11T16:34:40.000Z</lastmod>
-  </url><url>
-    <loc>https://melaniayoo.github.io/quartz/electrical-engineering/electronic-devices/mosfet</loc>
-    <lastmod>2026-09-11T16:34:40.000Z</lastmod>
-  </url><url>
-    <loc>https://melaniayoo.github.io/quartz/electrical-engineering/electronic-devices/resistor</loc>
-    <lastmod>2026-09-11T16:34:40.000Z</lastmod>
-  </url><url>
-    <loc>https://melaniayoo.github.io/quartz/electrical-engineering/electronic-devices/switching-converter</loc>
-    <lastmod>2026-09-11T16:34:40.000Z</lastmod>
-  </url><url>
-    <loc>https://melaniayoo.github.io/quartz/electrical-engineering/electronic-devices/transistor</loc>
-    <lastmod>2026-09-11T16:34:40.000Z</lastmod>
-  </url><url>
-    <loc>https://melaniayoo.github.io/quartz/electrical-engineering/electronic-devices/voltage-regulator</loc>
     <lastmod>2026-09-11T16:34:40.000Z</lastmod>
   </url><url>
     <loc>https://melaniayoo.github.io/quartz/electrical-engineering/circuit-analysis/ac-circuit-analysis</loc>
@@ -251,11 +344,32 @@
     <loc>https://melaniayoo.github.io/quartz/electrical-engineering/circuit-analysis/thevenin</loc>
     <lastmod>2026-09-11T16:34:40.000Z</lastmod>
   </url><url>
+    <loc>https://melaniayoo.github.io/quartz/electrical-engineering/electronic-devices/capacitor</loc>
+    <lastmod>2026-09-11T16:34:40.000Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/electrical-engineering/electronic-devices/diode</loc>
+    <lastmod>2026-09-11T16:34:40.000Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/electrical-engineering/electronic-devices/mosfet</loc>
+    <lastmod>2026-09-11T16:34:40.000Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/electrical-engineering/electronic-devices/resistor</loc>
+    <lastmod>2026-09-11T16:34:40.000Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/electrical-engineering/electronic-devices/switching-converter</loc>
+    <lastmod>2026-09-11T16:34:40.000Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/electrical-engineering/electronic-devices/transistor</loc>
+    <lastmod>2026-10-17T20:05:02.000Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/electrical-engineering/electronic-devices/voltage-regulator</loc>
+    <lastmod>2026-09-11T16:34:40.000Z</lastmod>
+  </url><url>
     <loc>https://melaniayoo.github.io/quartz/electrical-engineering/semiconductor/dac</loc>
     <lastmod>2026-09-11T16:34:40.000Z</lastmod>
   </url><url>
     <loc>https://melaniayoo.github.io/quartz/electrical-engineering/semiconductor/ddi</loc>
-    <lastmod>2026-09-21T02:22:07.133Z</lastmod>
+    <lastmod>2026-10-17T20:05:02.000Z</lastmod>
   </url><url>
     <loc>https://melaniayoo.github.io/quartz/electrical-engineering/semiconductor/digital-logic-design</loc>
     <lastmod>2026-09-11T16:34:40.000Z</lastmod>
@@ -267,7 +381,7 @@
     <lastmod>2026-09-11T16:34:40.000Z</lastmod>
   </url><url>
     <loc>https://melaniayoo.github.io/quartz/electrical-engineering/semiconductor/euv</loc>
-    <lastmod>2026-09-21T02:12:32.822Z</lastmod>
+    <lastmod>2026-10-17T20:05:02.000Z</lastmod>
   </url><url>
     <loc>https://melaniayoo.github.io/quartz/electrical-engineering/semiconductor/feedback-system</loc>
     <lastmod>2026-09-11T16:34:40.000Z</lastmod>
@@ -279,25 +393,25 @@
     <lastmod>2026-09-11T16:34:40.000Z</lastmod>
   </url><url>
     <loc>https://melaniayoo.github.io/quartz/electrical-engineering/semiconductor/ic</loc>
-    <lastmod>2026-09-11T16:34:40.000Z</lastmod>
+    <lastmod>2026-10-17T20:05:02.000Z</lastmod>
   </url><url>
     <loc>https://melaniayoo.github.io/quartz/electrical-engineering/semiconductor/industry</loc>
-    <lastmod>2026-09-11T16:34:40.000Z</lastmod>
+    <lastmod>2026-10-17T20:05:02.000Z</lastmod>
   </url><url>
     <loc>https://melaniayoo.github.io/quartz/electrical-engineering/semiconductor/mixed-signal</loc>
     <lastmod>2026-09-11T16:34:40.000Z</lastmod>
   </url><url>
     <loc>https://melaniayoo.github.io/quartz/electrical-engineering/semiconductor/mobile-ap</loc>
-    <lastmod>2026-09-21T03:04:19.124Z</lastmod>
+    <lastmod>2026-10-17T20:05:02.000Z</lastmod>
   </url><url>
     <loc>https://melaniayoo.github.io/quartz/electrical-engineering/semiconductor/module</loc>
-    <lastmod>2026-09-21T02:47:03.912Z</lastmod>
+    <lastmod>2026-10-17T20:05:02.000Z</lastmod>
   </url><url>
     <loc>https://melaniayoo.github.io/quartz/electrical-engineering/semiconductor/nanometer</loc>
-    <lastmod>2026-09-21T02:10:58.878Z</lastmod>
+    <lastmod>2026-10-17T20:05:02.000Z</lastmod>
   </url><url>
     <loc>https://melaniayoo.github.io/quartz/electrical-engineering/semiconductor/pmic</loc>
-    <lastmod>2026-09-21T03:17:42.169Z</lastmod>
+    <lastmod>2026-10-17T20:05:02.000Z</lastmod>
   </url><url>
     <loc>https://melaniayoo.github.io/quartz/electrical-engineering/semiconductor/ripple</loc>
     <lastmod>2026-09-11T16:34:40.000Z</lastmod>
@@ -306,16 +420,16 @@
     <lastmod>2026-09-11T16:34:40.000Z</lastmod>
   </url><url>
     <loc>https://melaniayoo.github.io/quartz/electrical-engineering/semiconductor/</loc>
-    <lastmod>2026-09-11T16:34:40.000Z</lastmod>
+    <lastmod>2026-10-17T20:05:02.000Z</lastmod>
   </url><url>
     <loc>https://melaniayoo.github.io/quartz/electrical-engineering/semiconductor/sensor</loc>
-    <lastmod>2026-09-21T03:12:02.379Z</lastmod>
+    <lastmod>2026-10-17T20:05:02.000Z</lastmod>
   </url><url>
     <loc>https://melaniayoo.github.io/quartz/electrical-engineering/semiconductor/signal</loc>
     <lastmod>2026-09-11T16:34:40.000Z</lastmod>
   </url><url>
     <loc>https://melaniayoo.github.io/quartz/electrical-engineering/semiconductor/soc</loc>
-    <lastmod>2026-09-11T16:34:40.000Z</lastmod>
+    <lastmod>2026-10-17T20:05:02.000Z</lastmod>
   </url><url>
     <loc>https://melaniayoo.github.io/quartz/electrical-engineering/semiconductor/stimulus</loc>
     <lastmod>2026-09-11T16:34:40.000Z</lastmod>
@@ -347,27 +461,54 @@
     <loc>https://melaniayoo.github.io/quartz/electrical-engineering/electronic-devices/amplifier/phase-margin</loc>
     <lastmod>2026-09-11T16:34:40.000Z</lastmod>
   </url><url>
-    <loc>https://melaniayoo.github.io/quartz/computer/</loc>
-    <lastmod>2026-10-08T10:35:16.913Z</lastmod>
+    <loc>https://melaniayoo.github.io/quartz/university/sinusoidal-signals</loc>
+    <lastmod>2026-10-28T09:51:08.711Z</lastmod>
   </url><url>
-    <loc>https://melaniayoo.github.io/quartz/university/</loc>
-    <lastmod>2026-10-08T10:35:16.913Z</lastmod>
+    <loc>https://melaniayoo.github.io/quartz/university/time-transformation</loc>
+    <lastmod>2026-10-28T10:05:38.511Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/university/linearity</loc>
+    <lastmod>2026-10-28T10:29:45.861Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/university/causality</loc>
+    <lastmod>2026-10-28T10:41:34.610Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/university/impulse-function</loc>
+    <lastmod>2026-10-28T11:01:21.528Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/university/impulse-response</loc>
+    <lastmod>2026-10-28T11:34:42.939Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/university/convolution</loc>
+    <lastmod>2026-10-28T12:00:33.733Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/university/differential-equations</loc>
+    <lastmod>2026-10-28T12:52:52.033Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/university/zero-input-and-zero-state-response</loc>
+    <lastmod>2026-10-28T13:11:37.161Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/computer/</loc>
+    <lastmod>2026-10-28T13:11:38.423Z</lastmod>
   </url><url>
     <loc>https://melaniayoo.github.io/quartz/web/</loc>
-    <lastmod>2026-10-08T10:35:16.913Z</lastmod>
+    <lastmod>2026-10-28T13:11:38.423Z</lastmod>
   </url><url>
-    <loc>https://melaniayoo.github.io/quartz/electrical-engineering/electronic-devices/</loc>
-    <lastmod>2026-10-08T10:35:16.913Z</lastmod>
-  </url><url>
-    <loc>https://melaniayoo.github.io/quartz/electrical-engineering/</loc>
-    <lastmod>2026-10-08T10:35:16.913Z</lastmod>
+    <loc>https://melaniayoo.github.io/quartz/university/</loc>
+    <lastmod>2026-10-28T13:11:38.423Z</lastmod>
   </url><url>
     <loc>https://melaniayoo.github.io/quartz/electrical-engineering/circuit-analysis/</loc>
-    <lastmod>2026-10-08T10:35:16.913Z</lastmod>
+    <lastmod>2026-10-28T13:11:38.423Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/electrical-engineering/</loc>
+    <lastmod>2026-10-28T13:11:38.423Z</lastmod>
+  </url><url>
+    <loc>https://melaniayoo.github.io/quartz/electrical-engineering/electronic-devices/</loc>
+    <lastmod>2026-10-28T13:11:38.423Z</lastmod>
   </url><url>
     <loc>https://melaniayoo.github.io/quartz/tags/certification</loc>
-    <lastmod>2026-10-08T10:35:16.913Z</lastmod>
+    <lastmod>2026-10-28T13:11:38.423Z</lastmod>
   </url><url>
     <loc>https://melaniayoo.github.io/quartz/tags/</loc>
-    <lastmod>2026-10-08T10:35:16.913Z</lastmod>
+    <lastmod>2026-10-28T13:11:38.423Z</lastmod>
   </url></urlset>
