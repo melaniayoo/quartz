@@ -1,5 +1,5 @@
 ---
-title: STM32 Microcontroller Fundamentals
+title: Lab B1
 ---
 
 ## What This Lab Is About

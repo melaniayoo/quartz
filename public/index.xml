@@ -10,61 +10,61 @@
     <link>https://melaniayoo.github.io/quartz/computer/</link>
     <guid>https://melaniayoo.github.io/quartz/computer/</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Wed, 28 Oct 2026 13:11:38 GMT</pubDate>
-  </item><item>
-    <title>web</title>
-    <link>https://melaniayoo.github.io/quartz/web/</link>
-    <guid>https://melaniayoo.github.io/quartz/web/</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Wed, 28 Oct 2026 13:11:38 GMT</pubDate>
+    <pubDate>Wed, 02 Dec 2026 20:36:47 GMT</pubDate>
   </item><item>
     <title>university</title>
     <link>https://melaniayoo.github.io/quartz/university/</link>
     <guid>https://melaniayoo.github.io/quartz/university/</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Wed, 28 Oct 2026 13:11:38 GMT</pubDate>
+    <pubDate>Wed, 02 Dec 2026 20:36:47 GMT</pubDate>
+  </item><item>
+    <title>web</title>
+    <link>https://melaniayoo.github.io/quartz/web/</link>
+    <guid>https://melaniayoo.github.io/quartz/web/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Wed, 02 Dec 2026 20:36:47 GMT</pubDate>
   </item><item>
     <title>circuit-analysis</title>
     <link>https://melaniayoo.github.io/quartz/electrical-engineering/circuit-analysis/</link>
     <guid>https://melaniayoo.github.io/quartz/electrical-engineering/circuit-analysis/</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Wed, 28 Oct 2026 13:11:38 GMT</pubDate>
+    <pubDate>Wed, 02 Dec 2026 20:36:47 GMT</pubDate>
   </item><item>
     <title>electrical engineering</title>
     <link>https://melaniayoo.github.io/quartz/electrical-engineering/</link>
     <guid>https://melaniayoo.github.io/quartz/electrical-engineering/</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Wed, 28 Oct 2026 13:11:38 GMT</pubDate>
+    <pubDate>Wed, 02 Dec 2026 20:36:47 GMT</pubDate>
   </item><item>
     <title>electronic-devices</title>
     <link>https://melaniayoo.github.io/quartz/electrical-engineering/electronic-devices/</link>
     <guid>https://melaniayoo.github.io/quartz/electrical-engineering/electronic-devices/</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Wed, 28 Oct 2026 13:11:38 GMT</pubDate>
+    <pubDate>Wed, 02 Dec 2026 20:36:47 GMT</pubDate>
   </item><item>
     <title>certification</title>
     <link>https://melaniayoo.github.io/quartz/tags/certification</link>
     <guid>https://melaniayoo.github.io/quartz/tags/certification</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Wed, 28 Oct 2026 13:11:38 GMT</pubDate>
+    <pubDate>Wed, 02 Dec 2026 20:36:47 GMT</pubDate>
   </item><item>
     <title>Tag Index</title>
     <link>https://melaniayoo.github.io/quartz/tags/</link>
     <guid>https://melaniayoo.github.io/quartz/tags/</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Wed, 28 Oct 2026 13:11:38 GMT</pubDate>
+    <pubDate>Wed, 02 Dec 2026 20:36:47 GMT</pubDate>
   </item><item>
-    <title>Zero Input and Zero State Response</title>
-    <link>https://melaniayoo.github.io/quartz/university/zero-input-and-zero-state-response</link>
-    <guid>https://melaniayoo.github.io/quartz/university/zero-input-and-zero-state-response</guid>
-    <description><![CDATA[ Splitting the Total Response Consider Q(D)y(t)=P(D)x(t), with initial conditions y(0^-)=\alpha_0,\quad y&#039;(0^-)=\alpha_1,\quad\ldots,\quad y^{(n-1)}(0^-)=\alpha_{n-1}, and an input that is zero for t&lt;0. ]]></description>
-    <pubDate>Wed, 28 Oct 2026 13:11:37 GMT</pubDate>
+    <title>BJT</title>
+    <link>https://melaniayoo.github.io/quartz/ece231/bjt</link>
+    <guid>https://melaniayoo.github.io/quartz/ece231/bjt</guid>
+    <description><![CDATA[ This was ECE231’s fifth lab on Bipolar Junction Transistors. ]]></description>
+    <pubDate>Wed, 02 Dec 2026 20:36:47 GMT</pubDate>
   </item><item>
-    <title>Differential Equations</title>
-    <link>https://melaniayoo.github.io/quartz/university/differential-equations</link>
-    <guid>https://melaniayoo.github.io/quartz/university/differential-equations</guid>
-    <description><![CDATA[ A Differential Equation Alone Does Not Define a Unique Output Consider a constant-coefficient differential equation Q(D)y(t)=P(D)x(t), where Q has degree n. ]]></description>
-    <pubDate>Wed, 28 Oct 2026 12:52:52 GMT</pubDate>
+    <title>Lab B3</title>
+    <link>https://melaniayoo.github.io/quartz/university/lab-b3</link>
+    <guid>https://melaniayoo.github.io/quartz/university/lab-b3</guid>
+    <description><![CDATA[ The irrigation controller integrates the B1/B2 exercises into one STM32 application. ]]></description>
+    <pubDate>Mon, 23 Nov 2026 00:33:22 GMT</pubDate>
   </item>
     </channel>
   </rss>
