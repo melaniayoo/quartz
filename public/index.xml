@@ -10,61 +10,61 @@
     <link>https://melaniayoo.github.io/quartz/computer/</link>
     <guid>https://melaniayoo.github.io/quartz/computer/</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Thu, 10 Dec 2026 01:04:07 GMT</pubDate>
+    <pubDate>Tue, 15 Dec 2026 06:25:25 GMT</pubDate>
   </item><item>
     <title>web</title>
     <link>https://melaniayoo.github.io/quartz/web/</link>
     <guid>https://melaniayoo.github.io/quartz/web/</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Thu, 10 Dec 2026 01:04:07 GMT</pubDate>
+    <pubDate>Tue, 15 Dec 2026 06:25:25 GMT</pubDate>
   </item><item>
     <title>university</title>
     <link>https://melaniayoo.github.io/quartz/university/</link>
     <guid>https://melaniayoo.github.io/quartz/university/</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Thu, 10 Dec 2026 01:04:07 GMT</pubDate>
-  </item><item>
-    <title>circuit-analysis</title>
-    <link>https://melaniayoo.github.io/quartz/electrical-engineering/circuit-analysis/</link>
-    <guid>https://melaniayoo.github.io/quartz/electrical-engineering/circuit-analysis/</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Thu, 10 Dec 2026 01:04:07 GMT</pubDate>
-  </item><item>
-    <title>electrical engineering</title>
-    <link>https://melaniayoo.github.io/quartz/electrical-engineering/</link>
-    <guid>https://melaniayoo.github.io/quartz/electrical-engineering/</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Thu, 10 Dec 2026 01:04:07 GMT</pubDate>
+    <pubDate>Tue, 15 Dec 2026 06:25:25 GMT</pubDate>
   </item><item>
     <title>electronic-devices</title>
     <link>https://melaniayoo.github.io/quartz/electrical-engineering/electronic-devices/</link>
     <guid>https://melaniayoo.github.io/quartz/electrical-engineering/electronic-devices/</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Thu, 10 Dec 2026 01:04:07 GMT</pubDate>
+    <pubDate>Tue, 15 Dec 2026 06:25:25 GMT</pubDate>
+  </item><item>
+    <title>electrical engineering</title>
+    <link>https://melaniayoo.github.io/quartz/electrical-engineering/</link>
+    <guid>https://melaniayoo.github.io/quartz/electrical-engineering/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Tue, 15 Dec 2026 06:25:25 GMT</pubDate>
+  </item><item>
+    <title>circuit-analysis</title>
+    <link>https://melaniayoo.github.io/quartz/electrical-engineering/circuit-analysis/</link>
+    <guid>https://melaniayoo.github.io/quartz/electrical-engineering/circuit-analysis/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Tue, 15 Dec 2026 06:25:25 GMT</pubDate>
   </item><item>
     <title>certification</title>
     <link>https://melaniayoo.github.io/quartz/tags/certification</link>
     <guid>https://melaniayoo.github.io/quartz/tags/certification</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Thu, 10 Dec 2026 01:04:07 GMT</pubDate>
+    <pubDate>Tue, 15 Dec 2026 06:25:25 GMT</pubDate>
   </item><item>
     <title>Tag Index</title>
     <link>https://melaniayoo.github.io/quartz/tags/</link>
     <guid>https://melaniayoo.github.io/quartz/tags/</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Thu, 10 Dec 2026 01:04:07 GMT</pubDate>
+    <pubDate>Tue, 15 Dec 2026 06:25:25 GMT</pubDate>
   </item><item>
-    <title>Real Integrals and Inverse Fourier Transforms</title>
-    <link>https://melaniayoo.github.io/quartz/university/real-integrals-and-inverse-fourier-transforms</link>
-    <guid>https://melaniayoo.github.io/quartz/university/real-integrals-and-inverse-fourier-transforms</guid>
-    <description><![CDATA[ Improper Real Integrals Recall that if the semicircular arc integral vanishes, \boxed{ \int_{-\infty}^{\infty}f(x)\,dx =2\pi i\sum_{\operatorname{Im}(z_k)&gt;0} \operatorname{Res}_{z=z_k}f(z) } Conditions: No poles on the real axis. ]]></description>
-    <pubDate>Thu, 10 Dec 2026 00:50:58 GMT</pubDate>
+    <title>Chapter 12 — Bipolar Junction Transistors</title>
+    <link>https://melaniayoo.github.io/quartz/ece231/chapter-12</link>
+    <guid>https://melaniayoo.github.io/quartz/ece231/chapter-12</guid>
+    <description><![CDATA[ *Neamen §§12.1.1–12.3.4 and 12.4.1–12.4.4 * 12.1.1–4 How the two junctions interact In a forward-active NPN, the forward-biased emitter junction lowers the barrier for electrons entering the p-base. ]]></description>
+    <pubDate>Tue, 15 Dec 2026 06:23:19 GMT</pubDate>
   </item><item>
-    <title>Applications of the Residue Theorem</title>
-    <link>https://melaniayoo.github.io/quartz/university/applications-of-the-residue-theorem</link>
-    <guid>https://melaniayoo.github.io/quartz/university/applications-of-the-residue-theorem</guid>
-    <description><![CDATA[ Residue Theorem Review For a simple closed CCW contour C: \boxed{ \oint_C f(z)\,dz =2\pi i\sum_{z_k\text{ inside }C} \operatorname{Res}_{z=z_k}f(z) } Only singularities inside the contour contribute. ]]></description>
-    <pubDate>Thu, 10 Dec 2026 00:41:06 GMT</pubDate>
+    <title>Chapter 10 - Fundamentals of the Metal-Oxide-Semiconductor Field Effect Transistor</title>
+    <link>https://melaniayoo.github.io/quartz/ece231/chapter-10</link>
+    <guid>https://melaniayoo.github.io/quartz/ece231/chapter-10</guid>
+    <description><![CDATA[ *Neamen §§10.1.1–10.1.2, 10.1.4–10.1.6 §§10.2–10.3.2 * 10.1.1 Read the band diagram (Figs. ]]></description>
+    <pubDate>Tue, 15 Dec 2026 06:22:35 GMT</pubDate>
   </item>
     </channel>
   </rss>
